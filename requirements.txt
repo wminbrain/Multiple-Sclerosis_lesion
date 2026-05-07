@@ -1,0 +1,4 @@
+LST_3.0.0 (MATLAB-- spm12 -- toolbox--lst) website: https://www.statistische-modellierung.de/LST_3.0.0.zip
+
+function\SPM12_seg.m  修改matlab路径
+
