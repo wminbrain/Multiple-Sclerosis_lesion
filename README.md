@@ -12,3 +12,18 @@ Please refer to these two papers：
 Published 2023 Jun 22. doi:10.1212/NXI.0000000000200133
 > 
 > Rissanen E, Tuisku J, Vahlberg T, et al. Microglial activation, white matter tract damage, and disability in MS. Neurol Neuroimmunol Neuroinflamm. 2018;5(3):e443. Published 2018 Mar 6. doi:10.1212/NXI.0000000000000443.
+
+
+## Contributing
+
+See the contributing file!
+
+PRs accepted.
+
+Small note: If editing the Readme, please conform to the specification.
+
+### Any optional sections
+
+## License
+
+[MIT © wm.](../LICENSE)
